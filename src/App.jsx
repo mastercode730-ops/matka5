@@ -9,7 +9,16 @@ import { fetchTodayResults, fetchMonthlyChart, fetchAnnouncement } from "./api";
 import PrivacyPolicy from "./components/PrivacyPolicy";
 import TermsConditions from "./components/TermsConditions";
 import Disclaimer from "./components/Disclaimer";
+import AboutUs from "./components/AboutUs";
+import InformationalGuide from "./components/InformationalGuide";
 import Footer from "./components/Footer";
+import {
+  BlogHomePreview,
+  BlogListPage,
+  BlogArticlePage,
+} from "./components/BlogSection";
+import { findBlogByPath } from "./data/blogs";
+import { applyPageSEO } from "./utils/seo";
 
 const MONTH_NAMES = [
   "January",
@@ -27,14 +36,29 @@ const MONTH_NAMES = [
 ];
 const REFRESH_MS = 15_000;
 
+const resolveSiteRoute = (pathname) => {
+  const path = (pathname || "/").toLowerCase().replace(/\/+$/, "") || "/";
+  if (path === "/privacy-policy" || path === "/privacy") return "privacy";
+  if (path === "/terms-conditions" || path === "/terms-and-conditions" || path === "/terms") return "terms";
+  if (path === "/disclaimer") return "disclaimer";
+  if (path === "/about" || path === "/about-us") return "about";
+  if (path === "/blog" || path === "/blogs" || path === "/articles") return "blog";
+  const matchedBlog = findBlogByPath(path);
+  if (matchedBlog) return matchedBlog.path;
+  return "home";
+};
+
 export default function App() {
-  const [currentPage, setCurrentPage] = useState(() => {
-    const path = window.location.pathname;
-    if (path === "/privacy-policy" || path === "/privacy") return "privacy";
-    if (path === "/terms-conditions" || path === "/terms") return "terms";
-    if (path === "/disclaimer") return "disclaimer";
-    return "home";
-  });
+  const [currentPage, setCurrentPage] = useState(() =>
+    typeof window !== "undefined" ? resolveSiteRoute(window.location.pathname) : "home",
+  );
+
+  const activeBlogPost = findBlogByPath(currentPage);
+  const isBlogView = currentPage === "blog" || Boolean(activeBlogPost);
+
+  useEffect(() => {
+    applyPageSEO({ page: currentPage, blogPost: activeBlogPost });
+  }, [currentPage, activeBlogPost]);
 
   const [games, setGames] = useState([]);
   const [todayDate, setTodayDate] = useState("");
@@ -52,11 +76,7 @@ export default function App() {
 
   useEffect(() => {
     const handlePopState = () => {
-      const path = window.location.pathname;
-      if (path === "/privacy-policy" || path === "/privacy") setCurrentPage("privacy");
-      else if (path === "/terms-conditions" || path === "/terms") setCurrentPage("terms");
-      else if (path === "/disclaimer") setCurrentPage("disclaimer");
-      else setCurrentPage("home");
+      setCurrentPage(resolveSiteRoute(window.location.pathname));
     };
 
     window.addEventListener("popstate", handlePopState);
@@ -64,15 +84,27 @@ export default function App() {
   }, []);
 
   const navigateTo = (page) => {
-    setCurrentPage(page);
+    const matchedBlog = findBlogByPath(page);
+    if (matchedBlog) {
+      setCurrentPage(matchedBlog.path);
+      if (window.location.pathname !== matchedBlog.path) {
+        window.history.pushState({}, "", matchedBlog.path);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    const normalized = page === "/" ? "home" : page;
+    setCurrentPage(normalized);
     window.scrollTo({ top: 0, behavior: "smooth" });
     const urlMap = {
-      privacy: "/privacy-policy",
-      terms: "/terms-conditions",
+      privacy: "/privacy",
+      terms: "/terms",
       disclaimer: "/disclaimer",
+      about: "/about",
+      blog: "/blog",
       home: "/",
     };
-    const targetUrl = urlMap[page] || "/";
+    const targetUrl = urlMap[normalized] || "/";
     if (window.location.pathname !== targetUrl) {
       window.history.pushState({}, "", targetUrl);
     }
@@ -106,7 +138,8 @@ export default function App() {
     try {
       const json = await fetchMonthlyChart(month, year);
       if (json && json.success && json.rows) {
-        setChartData(json);
+        const sortedRows = [...json.rows].sort((a, b) => Number(a.day) - Number(b.day));
+        setChartData({ ...json, rows: sortedRows });
       }
     } catch (e) {
       console.warn("[Matka5] Chart API failed:", e.message);
@@ -199,69 +232,136 @@ export default function App() {
 
       {/* ── HEADER ── */}
       <header className="header-mumbai">
-        <h1
-          style={{ cursor: "pointer" }}
-          onClick={() => navigateTo("home")}
-          title="Go to Home"
-        >
-          {SITE_NAME}
-        </h1>
+        {currentPage === "home" ? (
+          <h1
+            style={{ cursor: "pointer" }}
+            onClick={() => navigateTo("home")}
+            title="Go to Home"
+          >
+            {SITE_NAME}
+          </h1>
+        ) : (
+          <div
+            className="site-brand-title"
+            style={{ cursor: "pointer", fontSize: "28px", fontWeight: 900, color: "var(--gold-2)" }}
+            onClick={() => navigateTo("home")}
+            title="Go to Home"
+          >
+            {SITE_NAME}
+          </div>
+        )}
         <div className="sub">
           {fmtHindiDate(todayDate || new Date())} &bull; {SITE_DOMAIN}
         </div>
-        <div
+        <nav
+          aria-label="Primary Navigation"
           style={{
-            marginTop: 10,
+            marginTop: 12,
             display: "flex",
-            gap: "10px",
+            gap: "8px",
             justifyContent: "center",
             flexWrap: "wrap",
           }}
         >
           <a
-            href="https://www.Gabbar247.vip"
-            className="btn-wa-mumbai"
-            style={{ background: "#e53935" }}
+            href="/"
+            onClick={(e) => { e.preventDefault(); navigateTo("home"); }}
+            className="mumbai-btn"
+            style={{ textDecoration: "none", padding: "6px 14px" }}
           >
-            Login
+            🏠 Home
           </a>
           <a
-            href="https://www.Gabbar247.vip"
-            className="btn-wa-mumbai"
-            style={{ background: "#1e88e5" }}
+            href="/blog"
+            onClick={(e) => { e.preventDefault(); navigateTo("blog"); }}
+            className="mumbai-btn"
+            style={{ textDecoration: "none", padding: "6px 14px" }}
           >
-            Register
+            📰 Editorial / Blog
           </a>
           <a
-            href={WHATSAPP_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-wa-mumbai"
+            href="/about"
+            onClick={(e) => { e.preventDefault(); navigateTo("about"); }}
+            className="mumbai-btn"
+            style={{ textDecoration: "none", padding: "6px 14px" }}
           >
-            💬 खाईवाल WhatsApp सपोर्ट
+            ℹ️ About Us
           </a>
-        </div>
+          {!isBlogView && (
+            <>
+              <a
+                href="https://www.Gabbar247.vip"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-wa-mumbai"
+                style={{ background: "#e53935" }}
+              >
+                Login
+              </a>
+              <a
+                href="https://www.Gabbar247.vip"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-wa-mumbai"
+                style={{ background: "#1e88e5" }}
+              >
+                Register
+              </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-wa-mumbai"
+              >
+                💬 खाईवाल WhatsApp सपोर्ट
+              </a>
+            </>
+          )}
+        </nav>
       </header>
 
       {/* ── LIVE ANNOUNCEMENT / ADVERTISEMENT BANNER ── */}
-      {announcement && announcement.active && announcement.text && (
-        <div className="adv-banner" role="alert">
-          <div className="adv-banner-inner">
-            <span className="adv-badge">📢 SPECIAL NOTICE</span>
-            <span
-              className="adv-text"
-              dangerouslySetInnerHTML={{
-                __html: announcement.text.replace(
-                  /(https?:\/\/[^\s]+)/g,
-                  '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>',
-                ),
-              }}
-            />
+      {!isBlogView && announcement && announcement.active && announcement.text && (() => {
+        const cleanNotice = announcement.text.replace(/downlaod/gi, "download");
+        const hasUrl = /https?:\/\/[^\s]+/.test(cleanNotice);
+        return (
+          <div className="adv-banner" role="alert">
+            <div className="adv-banner-inner">
+              <span className="adv-badge">📢 SPECIAL NOTICE</span>
+              {hasUrl ? (
+                <span
+                  className="adv-text"
+                  dangerouslySetInnerHTML={{
+                    __html: cleanNotice.replace(
+                      /(https?:\/\/[^\s]+)/g,
+                      '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>',
+                    ),
+                  }}
+                />
+              ) : (
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="adv-text"
+                  style={{ color: "inherit", textDecoration: "underline", fontWeight: 700 }}
+                >
+                  {cleanNotice} →
+                </a>
+              )}
+            </div>
           </div>
-        </div>
-      )}
+        );
+      })()}
 
       <div className="wrap">
+        {activeBlogPost && (
+          <BlogArticlePage post={activeBlogPost} onNavigate={navigateTo} />
+        )}
+        {currentPage === "blog" && <BlogListPage onNavigate={navigateTo} />}
+        {currentPage === "about" && (
+          <AboutUs onBack={() => navigateTo("home")} />
+        )}
         {currentPage === "privacy" && (
           <PrivacyPolicy onBack={() => navigateTo("home")} />
         )}
@@ -513,6 +613,11 @@ export default function App() {
                 ))}
               </select>
             </div>
+            {/* ── LATEST EDITORIAL / BLOG ARTICLES ── */}
+            <BlogHomePreview onNavigate={navigateTo} />
+
+            {/* ── INFORMATIONAL GUIDE, TERMINOLOGY & FAQS ── */}
+            <InformationalGuide onNavigate={navigateTo} />
           </>
         )}
 

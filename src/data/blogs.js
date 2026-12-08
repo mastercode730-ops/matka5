@@ -3,6 +3,316 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "rbi-cyber-resilience-directions-non-bank-payment-operators-2026",
+    path: "/rbi-cyber-resilience-directions-non-bank-payment-operators-2026/",
+    title: "RBI’s November 2026 Cyber Directions: What They Mean for Digital Payments",
+    seoTitle: "RBI Cyber Resilience Directions 2026: Digital Payment Security",
+    metaDescription: "The RBI issued new cyber-resilience directions for authorised non-bank payment operators on 5 November 2026. Here are the key points and timelines.",
+    primaryKeyword: "RBI cyber resilience directions 2026",
+    supportingKeywords: ["digital payment security India", "non-bank payment system operators", "RBI November 2026"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Digital Finance",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "7 December 2026",
+    publishedDateISO: "2026-12-07",
+    updatedDate: "7 December 2026",
+    updatedDateISO: "2026-12-07",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-07-dec-2026.webp",
+    imageWidth: 435,
+    imageHeight: 724,
+    imageAlt: "Customer confirming a QR-code digital payment at a retail counter; illustrative image.",
+    imageCaption: "Illustrative AI-generated editorial image; not a photograph of a specific event or official.",
+    excerpt: "The RBI issued new cyber-resilience directions for authorised non-bank payment operators on 5 November 2026. Here are the key points and timelines.",
+    sections: [
+      {
+        heading: "The Story",
+        paragraphs: [
+          "Digital payments depend on more than the app a customer sees. Payment gateways, processors and other operators work behind the scenes. On 5 November 2026, the Reserve Bank of India issued consolidated Master Directions on Cyber Resilience and Digital Payment Security Controls for authorised non-bank Payment System Operators.",
+        ],
+      },
+      {
+        heading: "What the RBI Has Done",
+        paragraphs: [
+          "The directions bring earlier security instructions into a consolidated framework. The RBI says the aim is to help payment-system operators identify, assess, monitor and manage cyber and technology risks.",
+        ],
+      },
+      {
+        heading: "Who Is Covered?",
+        paragraphs: [
+          "The directions apply to authorised non-bank payment system operators. The RBI sets different implementation timing by category: the directions take effect upon publication for large and medium operators, while small operators have a later start date of 1 April 2028.",
+        ],
+      },
+      {
+        heading: "What Are the Main Themes?",
+        paragraphs: [
+          "The framework addresses governance, risk assessment, security controls and resilience. It also expects operators to consider risks arising from third-party providers and other links in the payment ecosystem.",
+        ],
+      },
+      {
+        heading: "What Should Customers Take from This?",
+        paragraphs: [
+          "The directions are primarily requirements for regulated operators, not a new set of steps customers must complete. Users should still keep payment apps updated, use screen locks, verify the recipient before confirming a transfer and never disclose an OTP or UPI PIN.",
+        ],
+      },
+      {
+        heading: "The Big Picture",
+        paragraphs: [
+          "As more everyday payments move online, resilience matters at every layer: the app, the payment operator, its vendors and the systems connecting them. The new directions put a clearer supervisory framework around that responsibility.",
+        ],
+      },
+      {
+        heading: "The Quick Take",
+        unorderedList: [
+          "RBI notification date: 5 November 2026",
+          "Applies to authorised non-bank payment system operators",
+          "Large and medium: effective on publication",
+          "Small operators: 1 April 2028",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "Reserve Bank of India – Master Directions on Cyber Resilience and Digital Payment Security Controls for non- bank PSOs, 5 November 2026",
+        url: "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+      },
+      {
+        label: "RBI – Master Directions index",
+        url: "https://www.rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx",
+      }
+    ],
+    editorialNote: "The implementation dates and scope above follow the RBI notification. This article is an explainer, not a compliance checklist or financial advice.",
+  },
+  {
+    slug: "four-climate-resilient-wheat-varieties-india-2026",
+    path: "/four-climate-resilient-wheat-varieties-india-2026/",
+    title: "Four New Wheat Varieties Target Heat, Water Stress and Delayed Sowing in India",
+    seoTitle: "Four Climate-Resilient Wheat Varieties Developed for Indian Farmers",
+    metaDescription: "Four new wheat varieties target heat stress, warmer winters and delayed sowing in Peninsular and Central India. Learn their names and recommended conditions.",
+    primaryKeyword: "climate resilient wheat varieties India 2026",
+    supportingKeywords: ["MACS Mahabal", "MACS Shivneri", "MACS Vindhya", "MACS Tamhini", "wheat heat stress"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Agriculture",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "6 December 2026",
+    publishedDateISO: "2026-12-06",
+    updatedDate: "6 December 2026",
+    updatedDateISO: "2026-12-06",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-06-dec-2026-b.webp",
+    imageWidth: 435,
+    imageHeight: 724,
+    imageAlt: "Agricultural scientist inspecting wheat ears in a field; illustrative agriculture image.",
+    imageCaption: "Illustrative AI-generated editorial image; not an official event, person, laboratory or field photograph.",
+    excerpt: "Four new wheat varieties target heat stress, warmer winters and delayed sowing in Peninsular and Central India. Learn their names and recommended conditions.",
+    sections: [
+      {
+        heading: "The Story",
+        paragraphs: [
+          "For wheat farmers, a warmer winter or a delayed sowing window can make a difficult season even harder. Four new wheat varieties developed by Agharkar Research Institute in Pune are designed to address some of those challenges in Peninsular and Central India, according to a government announcement on 4 December 2026.",
+        ],
+      },
+      {
+        heading: "Meet the Four Varieties",
+        unorderedList: [
+          "MACS 4135 (MACS Mahabal): a durum wheat variety for timely-sown irrigated conditions in the Peninsular and Central Zones.",
+          "MACS 6830 (MACS Shivneri): developed for late sowing in the Peninsular Zone, including situations where sowing follows sugarcane cultivation.",
+          "MACS 6837 (MACS Vindhya): a bread wheat variety for timely-sown irrigated conditions in the Central Zone.",
+          "MACS 6854 (MACS Tamhini): a late-sown bread wheat variety adapted to both Peninsular and Central India.",
+        ],
+      },
+      {
+        heading: "Which Varieties Have Been Notified?",
+        paragraphs: [
+          "The government says MACS 4135, MACS 6830 and MACS 6837 have been notified and recommended for commercial cultivation. The release proposal for MACS 6854 is in the final stages of submission to the Central Varietal Release Committee; it should not yet be described as fully notified.",
+        ],
+      },
+      {
+        heading: "Why These Traits Matter",
+        paragraphs: [
+          "The varieties target issues such as terminal heat stress, warmer winters, limited water and delayed sowing. The announcement also reports resistance to major wheat rust diseases, while individual varieties offer additional traits such as higher protein, zinc and iron content or suitability for particular food-processing uses.",
+        ],
+      },
+      {
+        heading: "A Note on Yield Figures",
+        paragraphs: [
+          "The government release reports average and potential yields from coordinated trials. These are research figures, not guaranteed farm results. Actual performance can vary with weather, soil, irrigation, seed quality and crop management.",
+        ],
+      },
+      {
+        heading: "What Farmers Should Check",
+        paragraphs: [
+          "Farmers should follow regional agricultural university and agriculture department recommendations before choosing a variety. The right seed depends on zone, sowing date, irrigation availability and local conditions.",
+        ],
+      },
+      {
+        heading: "The Quick Take",
+        unorderedList: [
+          "New varieties: 4",
+          "Target regions: Peninsular and Central India",
+          "Three varieties notified for commercial cultivation",
+          "One variety’s release proposal is still progressing",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "PIB / Department of Science and Technology – Four new climate-resilient wheat varieties, 4 December 2026 Variety status and trial yield figures are taken from the government announcement. The article distinguishes notified varieties from the variety whose release proposal is still being processed.",
+        url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345673&lang=2&reg=48",
+      }
+    ],
+    editorialNote: "Editorial note: This article is for general information. Confirm the latest official source before publishing later updates or changing figures.",
+  },
+  {
+    slug: "india-quantum-teaching-labs-46-national-quantum-mission-2026",
+    path: "/india-quantum-teaching-labs-46-national-quantum-mission-2026/",
+    title: "India Doubles Its Quantum Teaching Labs to 46: Why the New Campus Push Matters",
+    seoTitle: "India Launches 23 More Quantum Teaching Labs, Total Reaches 46",
+    metaDescription: "India has expanded its undergraduate quantum teaching labs to 46 across 17 states and two UTs. Here is what the National Quantum Mission initiative means.",
+    primaryKeyword: "India quantum labs 2026",
+    supportingKeywords: ["National Quantum Mission", "quantum technology education", "undergraduate quantum labs", "quantum workforce India"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Science & Technology",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "6 December 2026",
+    publishedDateISO: "2026-12-06",
+    updatedDate: "6 December 2026",
+    updatedDateISO: "2026-12-06",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-06-dec-2026-a.webp",
+    imageWidth: 445,
+    imageHeight: 724,
+    imageAlt: "University students working with an optical laser experiment in a science laboratory; illustrative technology image.",
+    imageCaption: "Illustrative AI-generated editorial image; not an official match, laboratory or wildlife photograph.",
+    excerpt: "India has expanded its undergraduate quantum teaching labs to 46 across 17 states and two UTs. Here is what the National Quantum Mission initiative means.",
+    sections: [
+      {
+        heading: "The Story",
+        paragraphs: [
+          "Quantum technology can sound like a subject reserved for specialist laboratories. India is trying to make it more accessible to students. On 5 December 2026, the government announced 23 additional undergraduate quantum teaching laboratories, taking the national total to 46.",
+        ],
+      },
+      {
+        heading: "The Announcement in Numbers",
+        unorderedList: [
+          "23 new undergraduate quantum teaching laboratories were launched.",
+          "The total has increased to 46 laboratories.",
+          "The institutions are spread across 17 states and two Union Territories.",
+          "The government said an initial ₹1 crore was provided to each institution to establish its laboratory.",
+        ],
+      },
+      {
+        heading: "What Will Students Learn?",
+        paragraphs: [
+          "Quantum technology draws on principles of quantum physics to develop tools in areas such as computing, communication and sensing. The laboratories are intended to give undergraduate students practical exposure, rather than leaving the subject only in theory or specialist research programmes.",
+        ],
+      },
+      {
+        heading: "Why the Government Is Building This Pipeline",
+        paragraphs: [
+          "The Ministry says the initiative is designed to strengthen an indigenous quantum education ecosystem and prepare a research-ready workforce. A Faculty Development Programme is also intended to help teachers build the capacity to teach the subject.",
+        ],
+      },
+      {
+        heading: "The Bigger Technology Picture",
+        paragraphs: [
+          "The announcement sits within the National Quantum Mission, launched in 2023. The government also highlighted progress in quantum-secured communication and work on a quantum-safe ecosystem. Such systems matter because future advances in computing could change how sensitive information is protected.",
+        ],
+      },
+      {
+        heading: "What to Watch Next",
+        paragraphs: [
+          "The important measure will be what happens inside the labs: student participation, trained faculty, research projects and links with universities and industry. A laboratory launch is a starting point; a sustained pipeline of skills and research will show whether the investment is working.",
+        ],
+      },
+      {
+        heading: "The Quick Take",
+        unorderedList: [
+          "New labs: 23",
+          "National total: 46",
+          "Reach: 17 states and 2 UTs",
+          "Initial support announced: ₹1 crore per institution",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "PIB / Ministry of Science & Technology – 23 additional undergraduate quantum teaching laboratories launched, 5 December 2026",
+        url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346002&lang=1&reg=3",
+      },
+      {
+        label: "PIB – Photo album of the quantum teaching laboratory launch, 5 December 2026 The laboratory counts, geographic coverage and funding figure are drawn from the government announcement. Future outcomes will depend on implementation, faculty development and student participation.",
+        url: "https://www.pib.gov.in/ShowAlbum.aspx?albumid=235599&lang=1&reg=3",
+      }
+    ],
+    editorialNote: "Editorial note: This article is written for general information. Check the linked primary source for later updates before republishing or changing figures.",
+  },
+  {
+    slug: "indore-upi-limit-scam-pensioner-couple",
+    path: "/indore-upi-limit-scam-pensioner-couple/",
+    title: "They Asked for a Higher UPI Limit. The Pension Couple Lost ₹5.99 Lakh Instead",
+    seoTitle: "Indore UPI Limit Scam: Pensioner Couple Reportedly Loses ₹5.99 Lakh",
+    metaDescription: "An Indore couple reportedly lost ₹5.99 lakh after a caller posing as a bank representative offered help with a UPI limit request.",
+    primaryKeyword: "Indore UPI fraud",
+    supportingKeywords: ["UPI limit scam", "bank impersonation", "senior citizen cyber safety"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Cyber Safety Case Study",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "5 December 2026",
+    publishedDateISO: "2026-12-05",
+    updatedDate: "5 December 2026",
+    updatedDateISO: "2026-12-05",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-05-dec-2026-b.webp",
+    imageWidth: 400,
+    imageHeight: 235,
+    imageAlt: "Senior couple looking at a smartphone together; illustrative image, not the actual victims.",
+    imageCaption: "Illustrative AI-generated image. It is not a photograph of the actual people, locations, or events described.",
+    excerpt: "An Indore couple reportedly lost ₹5.99 lakh after a caller posing as a bank representative offered help with a UPI limit request.",
+    sections: [
+      {
+        heading: "A routine banking request became the opening",
+        paragraphs: [
+          "For many people, a UPI limit is simply a setting they want clarified before paying bills or sending money. A request to increase that limit sounds ordinary. That is precisely why an unexpected follow-up call claiming to help with the request can feel believable.",
+          "The Free Press Journal reported that a retired pensioner in Indore had submitted an online request to raise his UPI limit. Later, a caller displaying a Bank of India customer-care logo allegedly contacted him and offered to process the request.",
+        ],
+      },
+      {
+        heading: "The reported loss",
+        paragraphs: [
+          "According to the report published on 30 September 2026, the caller allegedly obtained account details from the pensioner and then persuaded him to extend the same process to his wife. The couple later discovered that ₹5,99,842 had been debited: ₹1,74,842 from the husband’s account across three transactions and ₹4,25,000 from the wife’s account across two transactions.",
+          "The report said the couple noticed the loss while checking their pension balance and that police registered a case and began tracing the transactions. These are reported allegations, not a final finding by a court.",
+        ],
+      },
+      {
+        heading: "Why the caller’s display name should not decide trust",
+        paragraphs: [
+          "A bank logo or familiar institution name on a phone screen can be copied or spoofed. Caller ID is not identity verification. A genuine bank employee should not need your UPI PIN, OTP or remote access to your phone to explain a transaction limit.",
+          "Be cautious if a caller asks you to install an app, click a link, share your screen, read out a code or enter a PIN while they remain on the line. A request to increase a limit should be handled only inside the bank’s official app, website or verified branch channel.",
+        ],
+      },
+      {
+        heading: "A small checklist for households",
+        paragraphs: [
+          "Never share your UPI PIN or OTP. Remember that a UPI PIN is used to authorize a payment, not to receive money. Do not install remote-access or screen-sharing apps at the direction of an unknown caller. If a bank-related call feels urgent, end it and call the number printed on your card or listed on the bank’s official website. For older family members, agree on a simple rule: discuss any unexpected banking instruction with a trusted person before acting. If money is debited without permission, contact the bank immediately, call 1930 and file a cybercrime complaint. Keep transaction IDs and screenshots.",
+        ],
+      },
+      {
+        heading: "The lesson beyond one family",
+        paragraphs: [
+          "This case illustrates how a familiar banking task can be used as a pretext. The safest response is to separate the request from the caller: verify the request directly with the bank, through a channel you choose yourself. Never let an incoming caller control the steps on your device.",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "Free Press Journal, 30 September 2026: “UPI Limit Scam Costs Pensioner Couple Nearly ₹6 Lakh In Indore.”",
+        url: "https://www.freepressjournal.in/indore/upi-limit-scam-costs-pensioner-couple-nearly-6-lakh-in-indore",
+      }
+    ],
+    editorialNote: "This article summarizes publicly reported allegations and investigative updates available from the cited source. Arrests and police allegations are not proof of guilt. Verify case status and update this article before publication if a later court or police update is available.",
+  },
+  {
     slug: "satyanarayana-raju-ipl-setback-smat-comeback-story",
     path: "/satyanarayana-raju-ipl-setback-smat-comeback-story/",
     title:

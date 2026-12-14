@@ -3,6 +3,91 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "delhi-police-535-crore-digital-arrest-cases-december-2026",
+    path: "/delhi-police-535-crore-digital-arrest-cases-december-2026/",
+    title: "₹5.35 Crore Safeguarded in 10 Live Digital-Arrest Cases: How Delhi Police Intervened",
+    seoTitle: "Delhi Police Safeguards ₹5.35 Crore in 10 Digital Arrest Cases",
+    metaDescription: "Delhi Police says its team safeguarded around ₹5.35 crore in 10 live digital-arrest fraud cases across six states on 7 December 2026.",
+    primaryKeyword: "Delhi Police digital arrest fraud",
+    supportingKeywords: ["₹5.35 crore safeguarded", "digital arrest scam India", "fake CBI video call", "cybercrime helpline"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Police Update",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "14 December 2026",
+    publishedDateISO: "2026-12-14",
+    updatedDate: "14 December 2026",
+    updatedDateISO: "2026-12-14",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-14-dec-2026.webp",
+    imageWidth: 512,
+    imageHeight: 512,
+    imageAlt: "Citizen discussing an online fraud concern with a police cybercrime helpdesk; illustrative image.",
+    imageCaption: "Illustrative AI-generated editorial image; not a documentary photograph.",
+    excerpt: "Delhi Police says its team safeguarded around ₹5.35 crore in 10 live digital-arrest fraud cases across six states on 7 December 2026.",
+    sections: [
+      {
+        heading: "The Story",
+        paragraphs: [
+          "Digital-arrest fraud often relies on fear, isolation and repeated video calls. A Delhi Police press release dated 9 December 2026 describes a different outcome: its Proactive Victim Identification and Protection team intervened in 10 live cases across six states and helped safeguard approximately ₹5.35 crore from further transfers.",
+        ],
+      },
+      {
+        heading: "What the Police Release Says",
+        unorderedList: [
+          "Intervention took place on 7 December 2026.",
+          "The team identified 10 live digital-arrest fraud cases across six states.",
+          "Approximately ₹5.35 crore in further fraudulent transfers was safeguarded, according to Delhi Police.",
+        ],
+      },
+      {
+        heading: "How the Impersonation Worked",
+        paragraphs: [
+          "The release says fraudsters posed as officials from agencies including the CBI, Enforcement Directorate and local police. They allegedly used continuous video calls, fabricated arrest warrants, money-laundering accusations and bogus legal notices to pressure victims.",
+        ],
+      },
+      {
+        heading: "Why the Intervention Matters",
+        paragraphs: [
+          "The protection team used financial tracking, victim counselling and coordination with police in different states. The key point is that an early intervention can interrupt a scam before another transfer is made.",
+        ],
+      },
+      {
+        heading: "Three Things to Remember",
+        unorderedList: [
+          "A video call does not place anyone under legal arrest.",
+          "Do not transfer money to prove innocence or settle a fabricated case.",
+          "End the call and independently contact the relevant agency through its official website or published number.",
+        ],
+      },
+      {
+        heading: "Report IT",
+        paragraphs: [
+          "For financial cyber fraud, call 1930 immediately and file a complaint at cybercrime.gov.in. Preserve call details, numbers, messages and transaction records.",
+        ],
+      },
+      {
+        heading: "The Quick Take",
+        unorderedList: [
+          "10 live cases identified",
+          "₹5.35 crore safeguarded from further transfers",
+          "Police action across six states",
+          "Never pay money to resolve a video-call threat",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "Delhi Police IFSO – Press release dated 9 December 2026",
+        url: "https://delhipolice.gov.in/Images/newpressrelease/97029_09%2012%2026%20IFSO%20FRAUDSTER.pdf",
+      },
+      {
+        label: "National Cyber Crime Reporting Portal",
+        url: "https://cybercrime.gov.in/",
+      }
+    ],
+    editorialNote: "The amount is described by Delhi Police as safeguarded from further transfers; it should not be described as money recovered from completed losses.",
+  },
+  {
     slug: "201-online-gaming-complaints-september-2026-meity-cic",
     path: "/201-online-gaming-complaints-september-2026-meity-cic/",
     title: "India’s Online Gaming Law: 201 Complaints Were Reported by September, Says MeitY Reply",

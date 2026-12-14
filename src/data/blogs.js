@@ -3,6 +3,93 @@
 
 export const BLOG_POSTS = [
   {
+    slug: "201-online-gaming-complaints-september-2026-meity-cic",
+    path: "/201-online-gaming-complaints-september-2026-meity-cic/",
+    title: "India’s Online Gaming Law: 201 Complaints Were Reported by September, Says MeitY Reply",
+    seoTitle: "201 Online Gaming Complaints by September 2026: MeitY Reply Explained",
+    metaDescription: "MeitY told the CIC that 201 online gaming complaints had been received by 1 September 2026. Here is what the figure does and does not mean.",
+    primaryKeyword: "201 online gaming complaints",
+    supportingKeywords: ["MeitY CIC reply 2026", "Online Gaming Authority of India", "online gaming complaints India"],
+    searchIntent: "Informational / consumer awareness",
+    category: "Public Records",
+    author: "Matka Satta Site Editorial Desk",
+    publishedDate: "13 December 2026",
+    publishedDateISO: "2026-12-13",
+    updatedDate: "13 December 2026",
+    updatedDateISO: "2026-12-13",
+    readTime: "3–4 minutes",
+    image: "/images/matkasatta-site-13-dec-2026.webp",
+    imageWidth: 362,
+    imageHeight: 724,
+    imageAlt: "Citizen reviewing a document with a public-service official at a desk; illustrative image.",
+    imageCaption: "Illustrative AI-generated editorial image; not an official document or news photograph.",
+    excerpt: "MeitY told the CIC that 201 online gaming complaints had been received by 1 September 2026. Here is what the figure does and does not mean.",
+    sections: [
+      {
+        heading: "The Story",
+        paragraphs: [
+          "A number in a government reply has put online gaming complaints back in focus. On 18 September 2026, reports based on MeitY’s submission to the Central Information Commission said that 201 complaints related to online gaming had been received as of 1 September. The ministry also said no online game had yet been granted registration by the Online Gaming Authority of India at that point.",
+        ],
+      },
+      {
+        heading: "What the Reported Figure Says",
+        unorderedList: [
+          "201 complaints related to online gaming had been received by 1 September 2026.",
+          "The information was provided by MeitY in response to an RTI-related matter before the CIC.",
+          "The ministry’s reply said no online game had been granted registration by OGAI as of that date.",
+        ],
+      },
+      {
+        heading: "Why the Date Matters",
+        paragraphs: [
+          "The figure is a snapshot up to 1 September, not a count for the whole of 2026. It should not be described as the current total unless a newer official update confirms that.",
+        ],
+      },
+      {
+        heading: "What Users Should Take from IT",
+        paragraphs: [
+          "If an online platform asks for money or personal information, do not rely only on its advertisements or social-media claims. Check the service’s legal status and published grievance process. Keep copies of payment records and communications if you need to make a complaint.",
+        ],
+      },
+      {
+        heading: "Where Does the Framework Fit in?",
+        paragraphs: [
+          "The Promotion and Regulation of Online Gaming Act, 2025, and its Rules came into force on 1 May 2026. The framework establishes the Online Gaming Authority of India and distinguishes online money games from other categories.",
+        ],
+      },
+      {
+        heading: "The Takeaway",
+        paragraphs: [
+          "The 201 figure is important because it is tied to a stated date and a government reply. Good reporting keeps that context visible instead of turning a dated figure into a misleading current headline.",
+        ],
+      },
+      {
+        heading: "The Quick Take",
+        unorderedList: [
+          "Reported complaints: 201",
+          "Cut-off date: 1 September 2026",
+          "Source: MeitY reply to the CIC",
+          "No OGAI game registration reported as of that date",
+        ],
+      }
+    ],
+    sources: [
+      {
+        label: "The Economic Times / PTI – 201 complaints received, 18 September 2026",
+        url: "https://economictimes.indiatimes.com/tech/technology/no-online-game-registered-under-new-gaming-law-201-complaints-received-meity-to-cic/articleshow/134335529.cms",
+      },
+      {
+        label: "The New Indian Express – New gaming law: 201 complaints received, 18 September 2026",
+        url: "https://www.newindianexpress.com/india/2026/Sep/18/new-gaming-law-no-game-registered-yet-201-complaints-received-meity-tells-cic",
+      },
+      {
+        label: "PIB / MeitY – Online Gaming Rules, 2026",
+        url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254606&lang=1&reg=3",
+      }
+    ],
+    editorialNote: "The 201 figure is explicitly dated 1 September 2026 in the reported MeitY reply. Do not present it as a December total or as a count of proven offences.",
+  },
+  {
     slug: "rbi-cyber-resilience-directions-non-bank-payment-operators-2026",
     path: "/rbi-cyber-resilience-directions-non-bank-payment-operators-2026/",
     title: "RBI’s November 2026 Cyber Directions: What They Mean for Digital Payments",
